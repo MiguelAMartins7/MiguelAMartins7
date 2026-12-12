@@ -4,11 +4,15 @@
 
 I'm pursuing a technical program in Systems Development at ETEC and enrolled in Computer Science at FIAP, with classes expected to start in 2027. I enjoy learning through practical projects and I'm looking for my first professional opportunity in technology.
 
-## Featured project
+## Featured projects
 
 **[User Registration & Login — C# / ASP.NET Core MVC](https://github.com/MiguelAMartins7/ProjetoLogin2B)**
 
-Academic web application with MySQL integration, password hashing, cookie authentication and parameterized SQL queries.
+Academic web application with MySQL integration, password hashing, cookie authentication and parameterized SQL queries. Core authentication flows manually tested.
+
+**[CRUD Web Application — PHP / MySQL](https://github.com/MiguelAMartins7/crud-php-mysql)**
+
+Academic record management application with create, search, update and delete operations, PDO prepared statements, password hashing and inline form validation. Core CRUD flows manually tested.
 
 ## Education
 
