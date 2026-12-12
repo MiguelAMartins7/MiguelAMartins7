@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi, I'm Miguel! 👋
+Software Development Student | Brazil 🇧🇷
 
-<!--
-**MiguelAMartins7/MiguelAMartins7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About me
+- 🎓 Systems Development – ETEC
+- 💻 Computer Science – FIAP 2027
+- 🌎 Intermediate English
+- 🚀 Open to internship opportunities
 
-Here are some ideas to get you started:
+Languages & Technologies
+Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C#
+
+PHP
+
+JavaScript
+
+Kotlin
+
+HTML5
+
+CSS3
+
+MySQL
+
+.NET
+
+Git
+
+Azure DevOps
+
+Arduino
+
+
+
+Areas of interest
+ Software Engineering
+
+ Cybersecurity
+
+ Artificial Intelligence
+
+ Process Automation
+
+
+Currently looking for my first professional opportunity in technology.
