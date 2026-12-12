@@ -14,6 +14,10 @@ Academic web application with MySQL integration, password hashing, cookie authen
 
 Academic record management application with create, search, update and delete operations, PDO prepared statements, password hashing and inline form validation. Core CRUD flows manually tested.
 
+**[ChargeCity — Electric Vehicle Charging Simulator](https://github.com/MiguelAMartins7/Projeto-aula-cidade)**
+
+Academic C# and ASP.NET Core MVC application with a responsive interface, object-oriented charging calculations, input validation and estimated energy, charging time and cost. Console and web versions manually run locally.
+
 ## Education
 
 - **ETEC Vila Leopoldina** — Systems Development (in progress)
