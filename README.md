@@ -20,7 +20,7 @@ Academic C# and ASP.NET Core MVC application with a responsive interface, object
 
 ## Education
 
-- **ETEC Professor Basilides de Godoy** — Systems Development (expected completion: June 2027)
+- **ETEC Professor Basilides de Godoy** — Systems Development (2026 – expected completion: June 2027)
 - **FIAP** — Computer Science (expected start: 2027)
 - **Cultura Inglesa** — English studies through Evolution Pack 2; intermediate English
 
