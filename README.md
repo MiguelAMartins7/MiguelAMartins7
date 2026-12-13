@@ -1,6 +1,6 @@
 # Hi, I'm Miguel! 👋
 
-**Software Development Student | Computer Science — FIAP 2027 | São Paulo, Brazil**
+**Software Development Student | Computer Science — FIAP 2027 | Learning AI & Automation | São Paulo, Brazil**
 
 I'm pursuing a technical program in Systems Development at ETEC and enrolled in Computer Science at FIAP, with classes expected to start in 2027. I enjoy learning through practical projects and I'm looking for my first professional opportunity in technology.
 
@@ -20,25 +20,25 @@ Academic C# and ASP.NET Core MVC application with a responsive interface, object
 
 ## Education
 
-- **ETEC Vila Leopoldina** — Systems Development (in progress)
+- **ETEC Professor Basilides de Godoy** — Systems Development (expected completion: June 2027)
 - **FIAP** — Computer Science (expected start: 2027)
 - **Cultura Inglesa** — English studies through Evolution Pack 2; intermediate English
 
-## Technologies I've studied and used in projects
+## Technical foundations — beginner level
 
-| Area | Technologies |
-| --- | --- |
-| Programming | C#, Python, PHP, JavaScript, Kotlin, C/C++ (Arduino) |
-| Web & mobile | HTML, CSS, ASP.NET Core MVC, Bootstrap, Android Studio |
-| Databases | MySQL, SQL |
-| Tools & methods | Git, GitHub, Azure DevOps, Scrum, Make, Tinkercad |
+- Programming: C#, Python, PHP and JavaScript.
+- Web and databases: HTML, CSS, SQL and MySQL.
+- Version control: Git and GitHub.
+- Academic exposure to ASP.NET Core MVC; additional coursework has included Kotlin, object-oriented programming and Scrum.
 
-## Academic and practical experience
+## AI and automation — currently learning
 
-- Web development and database CRUD operations.
-- Software requirements, relational database modeling and test planning.
-- Mobile interface development with Kotlin and XML.
-- Collaboration in planning a WhatsApp workflow for a law firm, with a focus on client privacy.
+- Experimenting with generative AI and AI-assisted programming, debugging and documentation.
+- Exploring structured prompts and AI agents for research and lead discovery.
+- Studying workflow automation and integrations with Make and APIs.
+- Participated in planning a WhatsApp automation workflow for a law firm, with attention to client privacy.
+
+The AI agent experiments and automation workflow are learning projects, not production systems.
 
 ## Interests
 
